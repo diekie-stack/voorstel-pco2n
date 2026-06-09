@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+/* ---------------------------------------------------------------------------
+   Platform CO₂ Neutraal — voorstel
+   Merkpalet: rustig, professioneel B2B-SaaS. Klimaat, vertrouwen, techniek.
+--------------------------------------------------------------------------- */
+@theme {
+  --color-bg: #f5f9f6;
+  --color-surface: #ffffff;
+
+  --color-ink: #0f241d;
+  --color-ink-soft: #46615a;
+  --color-line: #e2ece6;
+
+  --color-brand: #137a52;
+  --color-brand-dark: #0e5e3f;
+  --color-brand-deep: #0b3d2a;
+  --color-brand-50: #e9f4ee;
+  --color-brand-100: #d3e9dd;
+
+  --color-coral: #ef9d88;
+  --color-sun: #f4c94a;
+  --color-water: #9bd0e6;
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Anker-secties houden ruimte vrij onder de sticky navigatie. */
+section[id],
+div[id="top"] {
+  scroll-margin-top: 5.5rem;
+}
+
+::selection {
+  background-color: var(--color-brand);
+  color: #ffffff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Geschikt om als PDF te exporteren vanuit de browser. */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff;
+  }
+  section[id] {
+    scroll-margin-top: 0;
+    break-inside: avoid;
+  }
+}
