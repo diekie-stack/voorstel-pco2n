@@ -29,9 +29,6 @@ export const metadata: Metadata = {
     "certificering",
     "verkoop",
   ],
-  icons: {
-    icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
-  },
   openGraph: {
     title,
     description,
